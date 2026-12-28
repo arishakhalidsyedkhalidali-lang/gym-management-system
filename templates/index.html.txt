@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% block body %}
+<section class="banner">
+ <h1>Build strength, one day at a time</h1>
+ <p>A friendly neighbourhood gym for beginners and regulars.</p>
+ <a class="button" href="{{ url_for('plans') }}">See membership plans</a>
+</section>
+<div class="row">
+ <article><h3>Open daily</h3><p>6 am to 11 pm.</p></article>
+ <article><h3>Guided training</h3><p>Coaches on the floor.</p></article>
+ <article><h3>New machines</h3><p>Strength and cardio zones.</p></article>
+</div>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>About Us</h1>
+<p>Our goal is to help every member train safely and stay consistent.</p>
+<h2>Our Coaches</h2>
+<div class="row">
+ {% for name, skill in trainers %}
+ <article><h3>{{ name }}</h3><p>{{ skill }} coach</p></article>
+ {% endfor %}
+</div>
+<h2>Facilities</h2>
+<p>Free weights, treadmills, yoga studio, showers and lockers.</p>
+{% endblock %}

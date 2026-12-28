@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>IronPulse | {{ title }}</title>
+ <link rel="stylesheet" href="{{ url_for('static', filename='theme.css') }}">
+</head>
+<body>
+ <header>
+ <strong>IronPulse Fitness</strong>
+ <nav>
+ {% for page, label in [("index", "Home"), ("team", "About Us"),
+ ("plans", "Membership")] %}
+ <a href="{{ url_for(page) }}"
+ class="{{ 'on' if request.endpoint == page }}">{{ label }}</a>
+ {% endfor %}
+ </nav>
+ </header>
+ <main>{% block body %}{% endblock %}</main>
+ <footer>IronPulse Gym Management System</footer>
+</body>
+</html>

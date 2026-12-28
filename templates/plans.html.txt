@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+{% block body %}
+<h1>Membership Plans</h1>
+<div class="row">
+ {% for plan in plans %}
+ <article>
+ <h3>{{ plan.name }}</h3>
+ <p class="fee">Rs. {{ plan.fee }} / month</p>
+ <ul>
+ {% for perk in plan.perks %}<li>{{ perk }}</li>{% endfor %}
+ </ul>
+ </article>
+ {% endfor %}
+</div>
+{% endblock %}
